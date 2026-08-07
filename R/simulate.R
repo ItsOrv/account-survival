@@ -4,3 +4,4 @@
 #' per-account frailty term. Follow-up ends at `days`, so accounts that never
 #' degrade are right-censored -- which is 145 of the 155 in the pool this is
 #' parameterised from.
+
