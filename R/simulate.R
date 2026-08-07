@@ -2,3 +2,4 @@
 #'
 #' Accounts enter healthy and leave for `restricted` at a hazard scaled by a
 #' per-account frailty term. Follow-up ends at `days`, so accounts that never
+#' degrade are right-censored -- which is 145 of the 155 in the pool this is
