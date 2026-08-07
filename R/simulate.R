@@ -5,3 +5,4 @@
 #' degrade are right-censored -- which is 145 of the 155 in the pool this is
 #' parameterised from.
 
+# Measured on 155 accounts sampled every 5 minutes for 40 days.
