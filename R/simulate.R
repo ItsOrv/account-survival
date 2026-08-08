@@ -7,3 +7,4 @@
 
 # Measured on 155 accounts sampled every 5 minutes for 40 days.
 POOL_ACCOUNTS <- 155L
+POOL_EVENTS <- 10L
