@@ -11,3 +11,4 @@ POOL_EVENTS <- 10L
 POOL_MEAN_FOLLOWUP_DAYS <- 28.0
 
 #' Daily hazard implied by the pool: 10 first-degradations over 155 accounts
+#' followed a mean of 28 days.
