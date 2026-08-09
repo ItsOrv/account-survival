@@ -13,3 +13,4 @@ POOL_MEAN_FOLLOWUP_DAYS <- 28.0
 #' Daily hazard implied by the pool: 10 first-degradations over 155 accounts
 #' followed a mean of 28 days.
 pool_daily_hazard <- function() {
+  POOL_EVENTS / (POOL_ACCOUNTS * POOL_MEAN_FOLLOWUP_DAYS)
