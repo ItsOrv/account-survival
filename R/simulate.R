@@ -16,3 +16,4 @@ pool_daily_hazard <- function() {
   POOL_EVENTS / (POOL_ACCOUNTS * POOL_MEAN_FOLLOWUP_DAYS)
 }
 
+#' @param n number of accounts
