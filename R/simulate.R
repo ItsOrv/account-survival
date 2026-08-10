@@ -17,3 +17,4 @@ pool_daily_hazard <- function() {
 }
 
 #' @param n number of accounts
+#' @param days administrative censoring time
