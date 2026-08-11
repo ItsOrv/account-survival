@@ -20,3 +20,4 @@ pool_daily_hazard <- function() {
 #' @param days administrative censoring time
 #' @param hazard baseline daily hazard of a first degradation
 #' @param frailty_sd log-normal spread of per-account risk; 0 means every
+#'   account is identical, which the pool clearly is not
