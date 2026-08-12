@@ -22,3 +22,4 @@ pool_daily_hazard <- function() {
 #' @param frailty_sd log-normal spread of per-account risk; 0 means every
 #'   account is identical, which the pool clearly is not
 #' @param cohort optional factor to compare (e.g. warmed vs not); the second
+#'   level gets `hazard_ratio` times the baseline hazard
