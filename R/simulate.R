@@ -24,3 +24,4 @@ pool_daily_hazard <- function() {
 #' @param cohort optional factor to compare (e.g. warmed vs not); the second
 #'   level gets `hazard_ratio` times the baseline hazard
 simulate_accounts <- function(n = 155L,
+                              days = 40,
