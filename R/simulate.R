@@ -28,3 +28,4 @@ simulate_accounts <- function(n = 155L,
                               hazard = pool_daily_hazard(),
                               frailty_sd = 0.5,
                               hazard_ratio = 1.0,
+                              seed = NULL) {
