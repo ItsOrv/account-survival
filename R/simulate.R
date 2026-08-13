@@ -25,3 +25,4 @@ pool_daily_hazard <- function() {
 #'   level gets `hazard_ratio` times the baseline hazard
 simulate_accounts <- function(n = 155L,
                               days = 40,
+                              hazard = pool_daily_hazard(),
