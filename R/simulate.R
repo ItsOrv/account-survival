@@ -26,3 +26,4 @@ pool_daily_hazard <- function() {
 simulate_accounts <- function(n = 155L,
                               days = 40,
                               hazard = pool_daily_hazard(),
+                              frailty_sd = 0.5,
