@@ -30,3 +30,4 @@ simulate_accounts <- function(n = 155L,
                               hazard_ratio = 1.0,
                               seed = NULL) {
   if (!is.null(seed)) set.seed(seed)
+  if (n < 1) stop("n must be at least 1")
