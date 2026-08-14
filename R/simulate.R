@@ -29,3 +29,4 @@ simulate_accounts <- function(n = 155L,
                               frailty_sd = 0.5,
                               hazard_ratio = 1.0,
                               seed = NULL) {
+  if (!is.null(seed)) set.seed(seed)
