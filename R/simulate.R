@@ -31,3 +31,4 @@ simulate_accounts <- function(n = 155L,
                               seed = NULL) {
   if (!is.null(seed)) set.seed(seed)
   if (n < 1) stop("n must be at least 1")
+  if (days <= 0) stop("days must be positive")
