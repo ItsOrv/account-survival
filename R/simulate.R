@@ -35,3 +35,4 @@ simulate_accounts <- function(n = 155L,
   if (hazard <= 0) stop("hazard must be positive")
 
   cohort <- factor(
+    rep(c("standard", "warmed"), length.out = n),
