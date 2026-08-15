@@ -36,3 +36,4 @@ simulate_accounts <- function(n = 155L,
 
   cohort <- factor(
     rep(c("standard", "warmed"), length.out = n),
+    levels = c("standard", "warmed")
