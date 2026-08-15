@@ -33,3 +33,4 @@ simulate_accounts <- function(n = 155L,
   if (n < 1) stop("n must be at least 1")
   if (days <= 0) stop("days must be positive")
   if (hazard <= 0) stop("hazard must be positive")
+
