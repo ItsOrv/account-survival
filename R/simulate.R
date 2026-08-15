@@ -34,3 +34,4 @@ simulate_accounts <- function(n = 155L,
   if (days <= 0) stop("days must be positive")
   if (hazard <= 0) stop("hazard must be positive")
 
+  cohort <- factor(
