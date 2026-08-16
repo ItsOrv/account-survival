@@ -40,3 +40,4 @@ simulate_accounts <- function(n = 155L,
   )
   frailty <- exp(rnorm(n, mean = 0, sd = frailty_sd))
   rate <- hazard * frailty * ifelse(cohort == "warmed", hazard_ratio, 1)
+
