@@ -38,3 +38,4 @@ simulate_accounts <- function(n = 155L,
     rep(c("standard", "warmed"), length.out = n),
     levels = c("standard", "warmed")
   )
+  frailty <- exp(rnorm(n, mean = 0, sd = frailty_sd))
