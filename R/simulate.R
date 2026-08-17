@@ -43,3 +43,4 @@ simulate_accounts <- function(n = 155L,
 
   # Exponential time to first degradation, then administrative censoring.
   latent <- rexp(n, rate = rate)
+  observed <- pmin(latent, days)
