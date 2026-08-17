@@ -42,3 +42,4 @@ simulate_accounts <- function(n = 155L,
   rate <- hazard * frailty * ifelse(cohort == "warmed", hazard_ratio, 1)
 
   # Exponential time to first degradation, then administrative censoring.
+  latent <- rexp(n, rate = rate)
