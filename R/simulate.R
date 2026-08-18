@@ -45,3 +45,4 @@ simulate_accounts <- function(n = 155L,
   latent <- rexp(n, rate = rate)
   observed <- pmin(latent, days)
 
+  data.frame(
