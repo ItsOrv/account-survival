@@ -47,3 +47,4 @@ simulate_accounts <- function(n = 155L,
 
   data.frame(
     account = seq_len(n),
+    cohort = cohort,
