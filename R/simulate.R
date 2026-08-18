@@ -46,3 +46,4 @@ simulate_accounts <- function(n = 155L,
   observed <- pmin(latent, days)
 
   data.frame(
+    account = seq_len(n),
