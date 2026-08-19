@@ -50,3 +50,4 @@ simulate_accounts <- function(n = 155L,
     cohort = cohort,
     frailty = frailty,
     time = observed,
+    # 1 = degraded, 0 = still healthy when follow-up ended
