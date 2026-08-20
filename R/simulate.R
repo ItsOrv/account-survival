@@ -53,3 +53,4 @@ simulate_accounts <- function(n = 155L,
     # 1 = degraded, 0 = still healthy when follow-up ended
     event = as.integer(latent <= days)
   )
+}
