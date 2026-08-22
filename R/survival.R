@@ -4,3 +4,4 @@ suppressPackageStartupMessages(library(survival))
 
 #' Events per variable. With 10 events, a Cox model gets one covariate and no
 #' more; the usual rule of thumb is 10 events per covariate, and ignoring it is
+#' how you get a hazard ratio of 4.2 that disappears on the next 40 days of data.
