@@ -6,3 +6,4 @@ suppressPackageStartupMessages(library(survival))
 #' more; the usual rule of thumb is 10 events per covariate, and ignoring it is
 #' how you get a hazard ratio of 4.2 that disappears on the next 40 days of data.
 events_per_variable <- function(data, n_covariates) {
+  if (n_covariates < 1) stop("n_covariates must be at least 1")
