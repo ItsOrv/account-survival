@@ -9,3 +9,4 @@ events_per_variable <- function(data, n_covariates) {
   if (n_covariates < 1) stop("n_covariates must be at least 1")
   sum(data$event) / n_covariates
 }
+
