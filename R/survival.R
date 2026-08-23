@@ -10,3 +10,4 @@ events_per_variable <- function(data, n_covariates) {
   sum(data$event) / n_covariates
 }
 
+fit_km <- function(data, by_cohort = TRUE) {
