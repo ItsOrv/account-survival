@@ -13,3 +13,4 @@ events_per_variable <- function(data, n_covariates) {
 fit_km <- function(data, by_cohort = TRUE) {
   formula <- if (by_cohort) Surv(time, event) ~ cohort else Surv(time, event) ~ 1
   survfit(formula, data = data)
+}
