@@ -15,3 +15,4 @@ fit_km <- function(data, by_cohort = TRUE) {
   survfit(formula, data = data)
 }
 
+#' Survival probability and CI at a given day.
