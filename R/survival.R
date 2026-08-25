@@ -18,3 +18,4 @@ fit_km <- function(data, by_cohort = TRUE) {
 #' Survival probability and CI at a given day.
 survival_at <- function(fit, day) {
   summary(fit, times = day, extend = TRUE)
+}
