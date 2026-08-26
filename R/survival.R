@@ -22,3 +22,4 @@ survival_at <- function(fit, day) {
 
 logrank_test <- function(data) {
   survdiff(Surv(time, event) ~ cohort, data = data)
+}
