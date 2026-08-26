@@ -20,3 +20,4 @@ survival_at <- function(fit, day) {
   summary(fit, times = day, extend = TRUE)
 }
 
+logrank_test <- function(data) {
