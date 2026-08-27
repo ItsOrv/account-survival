@@ -25,3 +25,4 @@ logrank_test <- function(data) {
 }
 
 #' p-value from a survdiff object, which does not carry one directly.
+logrank_p <- function(test) {
