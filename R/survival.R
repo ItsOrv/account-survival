@@ -24,3 +24,4 @@ logrank_test <- function(data) {
   survdiff(Surv(time, event) ~ cohort, data = data)
 }
 
+#' p-value from a survdiff object, which does not carry one directly.
