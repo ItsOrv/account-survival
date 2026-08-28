@@ -27,3 +27,4 @@ logrank_test <- function(data) {
 #' p-value from a survdiff object, which does not carry one directly.
 logrank_p <- function(test) {
   pchisq(test$chisq, df = length(test$n) - 1, lower.tail = FALSE)
+}
