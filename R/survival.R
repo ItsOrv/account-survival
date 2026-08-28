@@ -29,3 +29,4 @@ logrank_p <- function(test) {
   pchisq(test$chisq, df = length(test$n) - 1, lower.tail = FALSE)
 }
 
+#' Cox proportional hazards with exactly the covariates you can afford.
