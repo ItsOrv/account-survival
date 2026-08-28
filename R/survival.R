@@ -28,3 +28,4 @@ logrank_test <- function(data) {
 logrank_p <- function(test) {
   pchisq(test$chisq, df = length(test$n) - 1, lower.tail = FALSE)
 }
+
