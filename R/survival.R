@@ -30,3 +30,4 @@ logrank_p <- function(test) {
 }
 
 #' Cox proportional hazards with exactly the covariates you can afford.
+fit_cox <- function(data, covariates = "cohort") {
