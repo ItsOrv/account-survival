@@ -33,3 +33,4 @@ logrank_p <- function(test) {
 fit_cox <- function(data, covariates = "cohort") {
   available <- sum(data$event)
   if (available < 10 * length(covariates)) {
+    warning(sprintf(
