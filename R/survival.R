@@ -36,3 +36,4 @@ fit_cox <- function(data, covariates = "cohort") {
     warning(sprintf(
       "%d events for %d covariate(s): below 10 events per variable, treat the estimate as indicative",
       available, length(covariates)
+    ))
