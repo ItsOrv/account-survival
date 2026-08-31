@@ -38,3 +38,4 @@ fit_cox <- function(data, covariates = "cohort") {
       available, length(covariates)
     ))
   }
+  formula <- as.formula(paste("Surv(time, event) ~", paste(covariates, collapse = " + ")))
