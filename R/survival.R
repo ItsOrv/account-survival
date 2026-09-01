@@ -44,3 +44,4 @@ fit_cox <- function(data, covariates = "cohort") {
 
 #' Schoenfeld residual test: if this is significant the hazard ratio is not
 #' constant over time and a single number does not describe the effect.
+check_proportional_hazards <- function(model) {
