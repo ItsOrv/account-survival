@@ -42,3 +42,4 @@ fit_cox <- function(data, covariates = "cohort") {
   coxph(formula, data = data)
 }
 
+#' Schoenfeld residual test: if this is significant the hazard ratio is not
