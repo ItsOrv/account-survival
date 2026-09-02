@@ -46,3 +46,4 @@ fit_cox <- function(data, covariates = "cohort") {
 #' constant over time and a single number does not describe the effect.
 check_proportional_hazards <- function(model) {
   cox.zph(model)
+}
