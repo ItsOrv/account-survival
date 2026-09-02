@@ -47,3 +47,4 @@ fit_cox <- function(data, covariates = "cohort") {
 check_proportional_hazards <- function(model) {
   cox.zph(model)
 }
+
