@@ -48,3 +48,4 @@ check_proportional_hazards <- function(model) {
   cox.zph(model)
 }
 
+summarise_fit <- function(data) {
