@@ -51,3 +51,4 @@ check_proportional_hazards <- function(model) {
 summarise_fit <- function(data) {
   fit <- fit_km(data, by_cohort = FALSE)
   at_30 <- survival_at(fit, 30)
+
