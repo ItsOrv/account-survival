@@ -53,3 +53,4 @@ summarise_fit <- function(data) {
   at_30 <- survival_at(fit, 30)
 
   list(
+    accounts = nrow(data),
