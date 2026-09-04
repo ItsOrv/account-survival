@@ -54,3 +54,4 @@ summarise_fit <- function(data) {
 
   list(
     accounts = nrow(data),
+    events = sum(data$event),
