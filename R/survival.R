@@ -56,3 +56,4 @@ summarise_fit <- function(data) {
     accounts = nrow(data),
     events = sum(data$event),
     censored = sum(data$event == 0),
+    median_followup = median(data$time),
