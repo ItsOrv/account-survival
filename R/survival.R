@@ -58,3 +58,4 @@ summarise_fit <- function(data) {
     censored = sum(data$event == 0),
     median_followup = median(data$time),
     survival_at_30 = at_30$surv,
+    survival_at_30_lower = at_30$lower,
