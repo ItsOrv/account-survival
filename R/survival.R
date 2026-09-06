@@ -61,3 +61,4 @@ summarise_fit <- function(data) {
     survival_at_30_lower = at_30$lower,
     survival_at_30_upper = at_30$upper
   )
+}
