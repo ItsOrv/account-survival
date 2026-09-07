@@ -2,3 +2,4 @@
 #'
 #' Simulate the study repeatedly at a given size and effect, count how often the
 #' log-rank test comes out significant. That fraction is the power.
+
