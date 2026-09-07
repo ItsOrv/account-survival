@@ -4,3 +4,4 @@
 #' log-rank test comes out significant. That fraction is the power.
 
 source(file.path("R", "simulate.R"))
+source(file.path("R", "survival.R"))
