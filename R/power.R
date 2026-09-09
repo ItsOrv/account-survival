@@ -9,3 +9,4 @@ source(file.path("R", "survival.R"))
 power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
                      alpha = 0.05, seed = 1) {
   set.seed(seed)
+  hits <- 0L
