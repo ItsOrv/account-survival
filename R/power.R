@@ -14,3 +14,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
 
   for (i in seq_len(replicates)) {
     data <- simulate_accounts(
+      n = n, days = days, hazard_ratio = hazard_ratio, seed = NULL
