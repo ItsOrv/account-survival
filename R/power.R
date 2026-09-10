@@ -12,3 +12,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
   hits <- 0L
   events <- integer(replicates)
 
+  for (i in seq_len(replicates)) {
