@@ -20,3 +20,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
 
     # A test needs at least one event in each arm to say anything.
     per_arm <- tapply(data$event, data$cohort, sum)
+    if (any(is.na(per_arm)) || any(per_arm == 0)) next
