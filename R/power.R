@@ -22,3 +22,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
     per_arm <- tapply(data$event, data$cohort, sum)
     if (any(is.na(per_arm)) || any(per_arm == 0)) next
 
+    if (logrank_p(logrank_test(data)) < alpha) hits <- hits + 1L
