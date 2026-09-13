@@ -25,3 +25,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
     if (logrank_p(logrank_test(data)) < alpha) hits <- hits + 1L
   }
 
+  data.frame(
