@@ -26,3 +26,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
   }
 
   data.frame(
+    n = n,
