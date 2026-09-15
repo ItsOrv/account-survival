@@ -34,3 +34,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
   )
 }
 
+power_curve <- function(sizes = c(155, 400, 1000, 2500),
