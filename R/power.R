@@ -36,3 +36,4 @@ power_at <- function(n, hazard_ratio, days = 40, replicates = 200,
 
 power_curve <- function(sizes = c(155, 400, 1000, 2500),
                         hazard_ratios = c(1.5, 2.0, 3.0),
+                        days = 40, replicates = 200, seed = 1) {
