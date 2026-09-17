@@ -40,3 +40,4 @@ power_curve <- function(sizes = c(155, 400, 1000, 2500),
   grid <- expand.grid(n = sizes, hazard_ratio = hazard_ratios)
   results <- Map(
     function(n, hr) power_at(n, hr, days = days, replicates = replicates, seed = seed),
+    grid$n, grid$hazard_ratio
