@@ -43,3 +43,4 @@ power_curve <- function(sizes = c(155, 400, 1000, 2500),
     grid$n, grid$hazard_ratio
   )
   do.call(rbind, results)
+}
