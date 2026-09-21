@@ -9,3 +9,4 @@ rule <- function(title) cat("\n", title, "\n", strrep("-", nchar(title)), "\n", 
 
 pool <- simulate_accounts(n = 155, days = 40, hazard_ratio = 1.0, seed = 42)
 
+rule("Pool as observed")
