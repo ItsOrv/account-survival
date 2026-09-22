@@ -15,3 +15,4 @@ cat(sprintf("accounts          %d\n", summary_stats$accounts))
 cat(sprintf("degraded          %d\n", summary_stats$events))
 cat(sprintf("still healthy     %d (right-censored)\n", summary_stats$censored))
 cat(sprintf("median follow-up  %.1f days\n", summary_stats$median_followup))
+cat(sprintf(
