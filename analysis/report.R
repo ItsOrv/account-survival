@@ -19,3 +19,4 @@ cat(sprintf(
   "survival at day 30  %.3f  (95%% CI %.3f - %.3f)\n",
   summary_stats$survival_at_30,
   summary_stats$survival_at_30_lower,
+  summary_stats$survival_at_30_upper
