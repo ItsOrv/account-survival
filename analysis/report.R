@@ -18,3 +18,4 @@ cat(sprintf("median follow-up  %.1f days\n", summary_stats$median_followup))
 cat(sprintf(
   "survival at day 30  %.3f  (95%% CI %.3f - %.3f)\n",
   summary_stats$survival_at_30,
+  summary_stats$survival_at_30_lower,
