@@ -23,3 +23,4 @@ cat(sprintf(
 ))
 
 rule("Events per variable")
+for (k in 1:3) {
