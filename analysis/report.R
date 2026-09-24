@@ -22,3 +22,4 @@ cat(sprintf(
   summary_stats$survival_at_30_upper
 ))
 
+rule("Events per variable")
