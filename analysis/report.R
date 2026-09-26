@@ -27,3 +27,4 @@ for (k in 1:3) {
   cat(sprintf("%d covariate(s): %.1f events each\n", k, events_per_variable(pool, k)))
 }
 
+rule("Cox, one covariate")
