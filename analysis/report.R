@@ -28,3 +28,4 @@ for (k in 1:3) {
 }
 
 rule("Cox, one covariate")
+model <- suppressWarnings(fit_cox(pool, covariates = "cohort"))
