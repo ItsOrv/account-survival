@@ -33,3 +33,4 @@ print(summary(model)$coefficients)
 cat("\nProportional hazards check:\n")
 print(check_proportional_hazards(model))
 
+rule("Log-rank, no real difference between cohorts")
