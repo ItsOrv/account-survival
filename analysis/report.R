@@ -34,3 +34,4 @@ cat("\nProportional hazards check:\n")
 print(check_proportional_hazards(model))
 
 rule("Log-rank, no real difference between cohorts")
+test <- logrank_test(pool)
