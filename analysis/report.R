@@ -37,3 +37,4 @@ rule("Log-rank, no real difference between cohorts")
 test <- logrank_test(pool)
 cat(sprintf("chisq %.3f, p = %.3f\n", test$chisq, logrank_p(test)))
 
+rule("Power: how large a pool detects a hazard ratio")
