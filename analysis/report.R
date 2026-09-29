@@ -39,3 +39,4 @@ cat(sprintf("chisq %.3f, p = %.3f\n", test$chisq, logrank_p(test)))
 
 rule("Power: how large a pool detects a hazard ratio")
 curve <- power_curve(
+  sizes = c(155, 400, 1000, 2500),
