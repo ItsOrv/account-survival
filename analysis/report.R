@@ -44,3 +44,4 @@ curve <- power_curve(
   replicates = 200,
   seed = 7
 )
+print(curve, row.names = FALSE)
