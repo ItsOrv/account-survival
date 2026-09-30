@@ -43,3 +43,4 @@ curve <- power_curve(
   hazard_ratios = c(1.5, 2.0, 3.0),
   replicates = 200,
   seed = 7
+)
