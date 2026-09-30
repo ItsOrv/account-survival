@@ -45,3 +45,4 @@ curve <- power_curve(
   seed = 7
 )
 print(curve, row.names = FALSE)
+
