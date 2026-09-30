@@ -46,3 +46,4 @@ curve <- power_curve(
 )
 print(curve, row.names = FALSE)
 
+rule("Reading")
