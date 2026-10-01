@@ -47,3 +47,4 @@ curve <- power_curve(
 print(curve, row.names = FALSE)
 
 rule("Reading")
+smallest <- curve[curve$power >= 0.8, ]
