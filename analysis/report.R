@@ -52,3 +52,4 @@ if (nrow(smallest) == 0) {
   cat("No configuration in the grid reaches 80% power.\n")
 } else {
   best <- smallest[order(smallest$n), ][1, ]
+  cat(sprintf(
