@@ -53,3 +53,4 @@ if (nrow(smallest) == 0) {
 } else {
   best <- smallest[order(smallest$n), ][1, ]
   cat(sprintf(
+    "First configuration at 80%% power: n = %d, hazard ratio %.1f (%.0f events).\n",
