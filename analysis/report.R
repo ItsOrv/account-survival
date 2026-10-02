@@ -50,3 +50,4 @@ rule("Reading")
 smallest <- curve[curve$power >= 0.8, ]
 if (nrow(smallest) == 0) {
   cat("No configuration in the grid reaches 80% power.\n")
+} else {
