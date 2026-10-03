@@ -55,3 +55,4 @@ if (nrow(smallest) == 0) {
   cat(sprintf(
     "First configuration at 80%% power: n = %d, hazard ratio %.1f (%.0f events).\n",
     best$n, best$hazard_ratio, best$mean_events
+  ))
