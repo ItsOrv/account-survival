@@ -4,3 +4,4 @@ test_that("pool hazard matches the observed rate", {
   # 10 events / (155 accounts * 28 days)
   expect_equal(pool_daily_hazard(), 10 / (155 * 28), tolerance = 1e-12)
 })
+
