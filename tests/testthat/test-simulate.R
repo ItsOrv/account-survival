@@ -5,3 +5,4 @@ test_that("pool hazard matches the observed rate", {
   expect_equal(pool_daily_hazard(), 10 / (155 * 28), tolerance = 1e-12)
 })
 
+test_that("simulate returns one row per account with the expected columns", {
