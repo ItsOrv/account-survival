@@ -9,3 +9,4 @@ test_that("simulate returns one row per account with the expected columns", {
   data <- simulate_accounts(n = 50, days = 40, seed = 1)
   expect_equal(nrow(data), 50)
   expect_setequal(names(data), c("account", "cohort", "frailty", "time", "event"))
+})
