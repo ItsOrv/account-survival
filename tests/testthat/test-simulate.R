@@ -11,3 +11,4 @@ test_that("simulate returns one row per account with the expected columns", {
   expect_setequal(names(data), c("account", "cohort", "frailty", "time", "event"))
 })
 
+test_that("event is binary and time never exceeds follow-up", {
