@@ -10,3 +10,4 @@ test_that("simulate returns one row per account with the expected columns", {
   expect_equal(nrow(data), 50)
   expect_setequal(names(data), c("account", "cohort", "frailty", "time", "event"))
 })
+
