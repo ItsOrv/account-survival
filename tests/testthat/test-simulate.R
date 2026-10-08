@@ -14,3 +14,4 @@ test_that("simulate returns one row per account with the expected columns", {
 test_that("event is binary and time never exceeds follow-up", {
   data <- simulate_accounts(n = 200, days = 40, seed = 2)
   expect_true(all(data$event %in% c(0L, 1L)))
+  expect_true(all(data$time <= 40))
