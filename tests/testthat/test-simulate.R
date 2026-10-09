@@ -18,3 +18,4 @@ test_that("event is binary and time never exceeds follow-up", {
   expect_true(all(data$time > 0))
 })
 
+test_that("censored accounts sit exactly at the follow-up boundary", {
