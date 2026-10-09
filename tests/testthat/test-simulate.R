@@ -19,3 +19,4 @@ test_that("event is binary and time never exceeds follow-up", {
 })
 
 test_that("censored accounts sit exactly at the follow-up boundary", {
+  data <- simulate_accounts(n = 300, days = 40, seed = 3)
