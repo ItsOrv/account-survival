@@ -16,3 +16,4 @@ test_that("event is binary and time never exceeds follow-up", {
   expect_true(all(data$event %in% c(0L, 1L)))
   expect_true(all(data$time <= 40))
   expect_true(all(data$time > 0))
+})
