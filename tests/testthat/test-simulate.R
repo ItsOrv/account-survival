@@ -23,3 +23,4 @@ test_that("censored accounts sit exactly at the follow-up boundary", {
   censored <- data[data$event == 0, ]
   expect_true(all(censored$time == 40))
 })
+
