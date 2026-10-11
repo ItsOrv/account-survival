@@ -27,3 +27,4 @@ test_that("censored accounts sit exactly at the follow-up boundary", {
 test_that("most accounts are censored at the observed hazard", {
   data <- simulate_accounts(n = 155, days = 40, seed = 4)
   expect_lt(sum(data$event), 40)
+  expect_gt(sum(data$event == 0), 100)
