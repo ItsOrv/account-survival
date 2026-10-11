@@ -24,3 +24,4 @@ test_that("censored accounts sit exactly at the follow-up boundary", {
   expect_true(all(censored$time == 40))
 })
 
+test_that("most accounts are censored at the observed hazard", {
