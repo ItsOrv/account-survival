@@ -30,3 +30,4 @@ test_that("most accounts are censored at the observed hazard", {
   expect_gt(sum(data$event == 0), 100)
 })
 
+test_that("a seed reproduces the same pool", {
