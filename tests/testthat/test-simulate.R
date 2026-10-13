@@ -33,3 +33,4 @@ test_that("most accounts are censored at the observed hazard", {
 test_that("a seed reproduces the same pool", {
   expect_equal(simulate_accounts(n = 30, seed = 9), simulate_accounts(n = 30, seed = 9))
 })
+
