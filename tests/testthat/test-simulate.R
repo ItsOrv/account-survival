@@ -37,3 +37,4 @@ test_that("a seed reproduces the same pool", {
 test_that("raising the hazard produces more events", {
   low <- simulate_accounts(n = 400, hazard = 0.001, seed = 5)
   high <- simulate_accounts(n = 400, hazard = 0.05, seed = 5)
+  expect_gt(sum(high$event), sum(low$event))
