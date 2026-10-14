@@ -35,3 +35,4 @@ test_that("a seed reproduces the same pool", {
 })
 
 test_that("raising the hazard produces more events", {
+  low <- simulate_accounts(n = 400, hazard = 0.001, seed = 5)
