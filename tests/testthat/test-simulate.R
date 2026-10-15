@@ -39,3 +39,4 @@ test_that("raising the hazard produces more events", {
   high <- simulate_accounts(n = 400, hazard = 0.05, seed = 5)
   expect_gt(sum(high$event), sum(low$event))
 })
+
