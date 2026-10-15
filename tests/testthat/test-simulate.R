@@ -41,3 +41,4 @@ test_that("raising the hazard produces more events", {
 })
 
 test_that("hazard ratio shifts the warmed cohort", {
+  data <- simulate_accounts(n = 3000, hazard_ratio = 5, seed = 6)
