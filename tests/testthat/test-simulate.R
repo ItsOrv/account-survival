@@ -40,3 +40,4 @@ test_that("raising the hazard produces more events", {
   expect_gt(sum(high$event), sum(low$event))
 })
 
+test_that("hazard ratio shifts the warmed cohort", {
