@@ -46,3 +46,4 @@ test_that("hazard ratio shifts the warmed cohort", {
   expect_gt(by_cohort[["warmed"]], by_cohort[["standard"]])
 })
 
+test_that("invalid arguments are rejected", {
