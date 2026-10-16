@@ -45,3 +45,4 @@ test_that("hazard ratio shifts the warmed cohort", {
   by_cohort <- tapply(data$event, data$cohort, mean)
   expect_gt(by_cohort[["warmed"]], by_cohort[["standard"]])
 })
+
