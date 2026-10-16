@@ -44,3 +44,4 @@ test_that("hazard ratio shifts the warmed cohort", {
   data <- simulate_accounts(n = 3000, hazard_ratio = 5, seed = 6)
   by_cohort <- tapply(data$event, data$cohort, mean)
   expect_gt(by_cohort[["warmed"]], by_cohort[["standard"]])
+})
