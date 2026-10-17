@@ -49,3 +49,4 @@ test_that("hazard ratio shifts the warmed cohort", {
 test_that("invalid arguments are rejected", {
   expect_error(simulate_accounts(n = 0), "n must be")
   expect_error(simulate_accounts(days = 0), "days must be")
+  expect_error(simulate_accounts(hazard = 0), "hazard must be")
