@@ -7,3 +7,4 @@ test_that("events per variable divides the event count", {
   expect_error(events_per_variable(data, 0), "at least 1")
 })
 
+test_that("Kaplan-Meier survival starts at one and never increases", {
