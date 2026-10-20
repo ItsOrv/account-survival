@@ -6,3 +6,4 @@ test_that("events per variable divides the event count", {
   expect_equal(events_per_variable(data, 2), sum(data$event) / 2)
   expect_error(events_per_variable(data, 0), "at least 1")
 })
+
