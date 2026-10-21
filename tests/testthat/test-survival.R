@@ -11,3 +11,4 @@ test_that("Kaplan-Meier survival starts at one and never increases", {
   fit <- fit_km(simulate_accounts(n = 300, seed = 2), by_cohort = FALSE)
   expect_lte(max(fit$surv), 1)
   expect_false(is.unsorted(rev(fit$surv)))
+})
