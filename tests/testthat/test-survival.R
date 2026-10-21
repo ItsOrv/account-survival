@@ -12,3 +12,4 @@ test_that("Kaplan-Meier survival starts at one and never increases", {
   expect_lte(max(fit$surv), 1)
   expect_false(is.unsorted(rev(fit$surv)))
 })
+
