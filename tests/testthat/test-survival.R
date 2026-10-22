@@ -13,3 +13,4 @@ test_that("Kaplan-Meier survival starts at one and never increases", {
   expect_false(is.unsorted(rev(fit$surv)))
 })
 
+test_that("the confidence band brackets the estimate", {
