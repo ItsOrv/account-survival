@@ -15,3 +15,4 @@ test_that("Kaplan-Meier survival starts at one and never increases", {
 
 test_that("the confidence band brackets the estimate", {
   fit <- fit_km(simulate_accounts(n = 300, seed = 3), by_cohort = FALSE)
+  point <- survival_at(fit, 30)
