@@ -19,3 +19,4 @@ test_that("the confidence band brackets the estimate", {
   expect_lte(point$lower, point$surv)
   expect_gte(point$upper, point$surv)
 })
+
