@@ -20,3 +20,4 @@ test_that("the confidence band brackets the estimate", {
   expect_gte(point$upper, point$surv)
 })
 
+test_that("no real difference between cohorts is not called significant", {
