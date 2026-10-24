@@ -23,3 +23,4 @@ test_that("the confidence band brackets the estimate", {
 test_that("no real difference between cohorts is not called significant", {
   data <- simulate_accounts(n = 400, hazard_ratio = 1.0, seed = 4)
   expect_gt(logrank_p(logrank_test(data)), 0.05)
+})
