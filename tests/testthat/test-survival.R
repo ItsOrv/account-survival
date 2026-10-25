@@ -27,3 +27,4 @@ test_that("no real difference between cohorts is not called significant", {
 
 test_that("a large difference between cohorts is detected", {
   data <- simulate_accounts(n = 1500, hazard_ratio = 6, seed = 5)
+  expect_lt(logrank_p(logrank_test(data)), 0.01)
