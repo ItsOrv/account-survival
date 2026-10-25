@@ -25,3 +25,4 @@ test_that("no real difference between cohorts is not called significant", {
   expect_gt(logrank_p(logrank_test(data)), 0.05)
 })
 
+test_that("a large difference between cohorts is detected", {
