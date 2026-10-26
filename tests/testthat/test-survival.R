@@ -30,3 +30,4 @@ test_that("a large difference between cohorts is detected", {
   expect_lt(logrank_p(logrank_test(data)), 0.01)
 })
 
+test_that("Cox recovers the direction of a planted hazard ratio", {
