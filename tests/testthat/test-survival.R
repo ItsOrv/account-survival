@@ -31,3 +31,4 @@ test_that("a large difference between cohorts is detected", {
 })
 
 test_that("Cox recovers the direction of a planted hazard ratio", {
+  data <- simulate_accounts(n = 3000, hazard_ratio = 4, frailty_sd = 0, seed = 6)
