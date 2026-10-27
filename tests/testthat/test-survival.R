@@ -34,3 +34,4 @@ test_that("Cox recovers the direction of a planted hazard ratio", {
   data <- simulate_accounts(n = 3000, hazard_ratio = 4, frailty_sd = 0, seed = 6)
   model <- suppressWarnings(fit_cox(data))
   expect_gt(unname(coef(model)["cohortwarmed"]), 0)
+})
