@@ -39,3 +39,4 @@ test_that("Cox recovers the direction of a planted hazard ratio", {
 test_that("Cox warns when there are too few events for the covariates", {
   data <- simulate_accounts(n = 40, days = 10, seed = 7)
   expect_warning(fit_cox(data), "events per variable")
+})
