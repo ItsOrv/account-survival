@@ -36,3 +36,4 @@ test_that("Cox recovers the direction of a planted hazard ratio", {
   expect_gt(unname(coef(model)["cohortwarmed"]), 0)
 })
 
+test_that("Cox warns when there are too few events for the covariates", {
