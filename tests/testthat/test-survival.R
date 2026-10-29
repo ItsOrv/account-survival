@@ -41,3 +41,4 @@ test_that("Cox warns when there are too few events for the covariates", {
   expect_warning(fit_cox(data), "events per variable")
 })
 
+test_that("proportional hazards check returns a table with a global row", {
