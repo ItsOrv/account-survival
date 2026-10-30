@@ -46,3 +46,4 @@ test_that("proportional hazards check returns a table with a global row", {
   check <- check_proportional_hazards(suppressWarnings(fit_cox(data)))
   expect_true("GLOBAL" %in% rownames(check$table))
 })
+
