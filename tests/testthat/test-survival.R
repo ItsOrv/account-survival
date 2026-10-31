@@ -47,3 +47,4 @@ test_that("proportional hazards check returns a table with a global row", {
   expect_true("GLOBAL" %in% rownames(check$table))
 })
 
+test_that("summarise_fit counts events and censoring consistently", {
