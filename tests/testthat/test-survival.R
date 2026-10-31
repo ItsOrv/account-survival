@@ -49,3 +49,4 @@ test_that("proportional hazards check returns a table with a global row", {
 
 test_that("summarise_fit counts events and censoring consistently", {
   data <- simulate_accounts(n = 155, seed = 9)
+  stats <- summarise_fit(data)
