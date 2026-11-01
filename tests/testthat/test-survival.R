@@ -51,3 +51,4 @@ test_that("summarise_fit counts events and censoring consistently", {
   data <- simulate_accounts(n = 155, seed = 9)
   stats <- summarise_fit(data)
   expect_equal(stats$accounts, 155)
+  expect_equal(stats$events + stats$censored, 155)
