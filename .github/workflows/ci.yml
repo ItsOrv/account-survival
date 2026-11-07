@@ -20,3 +20,4 @@ jobs:
         with:
           packages: |
             any::survival
+            any::testthat
