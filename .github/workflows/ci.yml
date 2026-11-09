@@ -27,3 +27,4 @@ jobs:
         run: Rscript testthat.R
 
       - name: Run the analysis
+        run: Rscript analysis/report.R
