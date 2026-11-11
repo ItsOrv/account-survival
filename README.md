@@ -6,3 +6,4 @@ large does the pool have to be before you can prove anything about it?
 I run a pool of ~160 accounts. Ten of them hit their first restriction over 40
 days of monitoring; the other 145 were still healthy when the window closed.
 That shape — a handful of events and a large right-censored majority — is a
+survival problem, not a classification one, and treating it as classification
