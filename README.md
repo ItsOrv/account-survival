@@ -8,3 +8,4 @@ days of monitoring; the other 145 were still healthy when the window closed.
 That shape — a handful of events and a large right-censored majority — is a
 survival problem, not a classification one, and treating it as classification
 throws away the censored accounts.
+
