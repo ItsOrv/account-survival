@@ -10,3 +10,4 @@ survival problem, not a classification one, and treating it as classification
 throws away the censored accounts.
 
 This is the analysis. The companion repo
+[tg-account-risk](https://github.com/ItsOrv/tg-account-risk) asks whether the
