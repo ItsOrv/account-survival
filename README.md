@@ -9,3 +9,4 @@ That shape — a handful of events and a large right-censored majority — is a
 survival problem, not a classification one, and treating it as classification
 throws away the censored accounts.
 
+This is the analysis. The companion repo
