@@ -16,3 +16,4 @@ same telemetry supports a predictive model.
 ## The data
 
 | | |
+|---|---|
