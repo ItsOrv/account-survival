@@ -18,3 +18,4 @@ same telemetry supports a predictive model.
 | | |
 |---|---|
 | accounts | 155 |
+| first restrictions observed | 10 |
