@@ -21,3 +21,4 @@ same telemetry supports a predictive model.
 | first restrictions observed | 10 |
 | still healthy at the end | 145 (right-censored) |
 | mean follow-up | 28 days |
+| implied daily hazard | 10 / (155 × 28) = 0.0023 |
