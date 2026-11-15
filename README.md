@@ -20,3 +20,4 @@ same telemetry supports a predictive model.
 | accounts | 155 |
 | first restrictions observed | 10 |
 | still healthy at the end | 145 (right-censored) |
+| mean follow-up | 28 days |
