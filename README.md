@@ -24,3 +24,4 @@ same telemetry supports a predictive model.
 | implied daily hazard | 10 / (155 × 28) = 0.0023 |
 
 The simulator in `R/simulate.R` is calibrated to that hazard rather than
+shipping operational data. Per-account frailty is log-normal, because risk is
