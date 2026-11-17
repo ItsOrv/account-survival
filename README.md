@@ -29,3 +29,4 @@ not spread evenly: a minority of accounts account for most of the trouble.
 
 ## What it does
 
+```
