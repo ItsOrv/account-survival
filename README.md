@@ -30,3 +30,4 @@ not spread evenly: a minority of accounts account for most of the trouble.
 ## What it does
 
 ```
+R/simulate.R    account lifetimes at the observed hazard, with censoring
