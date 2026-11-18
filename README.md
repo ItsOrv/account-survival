@@ -33,3 +33,4 @@ not spread evenly: a minority of accounts account for most of the trouble.
 R/simulate.R    account lifetimes at the observed hazard, with censoring
 R/survival.R    Kaplan-Meier, log-rank, Cox, proportional hazards check
 R/power.R       simulation-based power: what pool size detects what effect
+analysis/report.R  reproduces every number below
