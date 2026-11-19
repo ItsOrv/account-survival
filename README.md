@@ -38,3 +38,4 @@ analysis/report.R  reproduces every number below
 
 ```bash
 Rscript analysis/report.R
+```
