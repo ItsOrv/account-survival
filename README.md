@@ -42,3 +42,4 @@ Rscript analysis/report.R
 
 ## Results
 
+**Survival.** At the observed hazard, 89.7% of accounts are still healthy on day
