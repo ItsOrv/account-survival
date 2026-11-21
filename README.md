@@ -45,3 +45,4 @@ Rscript analysis/report.R
 **Survival.** At the observed hazard, 89.7% of accounts are still healthy on day
 30 (95% CI 85.0% – 94.6%).
 
+**Cox, and why it has one covariate.** Ten events. The usual rule is ten events
