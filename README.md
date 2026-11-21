@@ -44,3 +44,4 @@ Rscript analysis/report.R
 
 **Survival.** At the observed hazard, 89.7% of accounts are still healthy on day
 30 (95% CI 85.0% – 94.6%).
+
