@@ -48,3 +48,4 @@ Rscript analysis/report.R
 **Cox, and why it has one covariate.** Ten events. The usual rule is ten events
 per covariate, so the model gets exactly one and the estimate is still soft:
 
+| covariates | events each |
