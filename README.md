@@ -49,3 +49,4 @@ Rscript analysis/report.R
 per covariate, so the model gets exactly one and the estimate is still soft:
 
 | covariates | events each |
+|---|---|
