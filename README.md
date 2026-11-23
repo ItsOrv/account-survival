@@ -52,3 +52,4 @@ per covariate, so the model gets exactly one and the estimate is still soft:
 |---|---|
 | 1 | 16.0 |
 | 2 | 8.0 |
+| 3 | 5.3 |
