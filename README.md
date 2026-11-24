@@ -55,3 +55,4 @@ per covariate, so the model gets exactly one and the estimate is still soft:
 | 3 | 5.3 |
 
 Fitting age, proxy provider, warmup phase, and cohort together would produce
+four confident-looking hazard ratios off ten events. They would not survive the
