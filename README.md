@@ -54,3 +54,4 @@ per covariate, so the model gets exactly one and the estimate is still soft:
 | 2 | 8.0 |
 | 3 | 5.3 |
 
+Fitting age, proxy provider, warmup phase, and cohort together would produce
