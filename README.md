@@ -59,3 +59,4 @@ four confident-looking hazard ratios off ten events. They would not survive the
 next 40 days of data.
 
 **Power.** 200 simulated studies per cell, log-rank at α = 0.05:
+
