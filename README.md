@@ -61,3 +61,4 @@ next 40 days of data.
 **Power.** 200 simulated studies per cell, log-rank at α = 0.05:
 
 | pool size | HR 1.5 | HR 2.0 | HR 3.0 |
+|---|---|---|---|
