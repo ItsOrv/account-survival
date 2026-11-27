@@ -68,3 +68,4 @@ next 40 days of data.
 | 2500 | **0.94** | 1.00 | 1.00 |
 
 At the pool size I actually have, only a tripling of risk is detectable. A 50%
+increase — which is a large effect operationally, easily worth changing a proxy
