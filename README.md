@@ -67,3 +67,4 @@ next 40 days of data.
 | 1000 | 0.57 | **0.98** | 1.00 |
 | 2500 | **0.94** | 1.00 | 1.00 |
 
+At the pool size I actually have, only a tripling of risk is detectable. A 50%
