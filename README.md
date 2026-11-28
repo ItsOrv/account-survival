@@ -71,3 +71,4 @@ At the pool size I actually have, only a tripling of risk is detectable. A 50%
 increase — which is a large effect operationally, easily worth changing a proxy
 provider over — needs about 2,500 accounts to establish at 80% power.
 
+That is the useful result. It means an A/B test on warmup strategy across the
