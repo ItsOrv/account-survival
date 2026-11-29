@@ -74,3 +74,4 @@ provider over — needs about 2,500 accounts to establish at 80% power.
 That is the useful result. It means an A/B test on warmup strategy across the
 current pool cannot settle anything short of a very large effect, and running
 one anyway produces a p-value that is mostly noise.
+
