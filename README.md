@@ -79,3 +79,4 @@ one anyway produces a p-value that is mostly noise.
 
 ```bash
 cd tests && Rscript testthat.R
+```
