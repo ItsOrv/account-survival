@@ -81,3 +81,4 @@ one anyway produces a p-value that is mostly noise.
 cd tests && Rscript testthat.R
 ```
 
+28 tests: the simulator's censoring boundary, monotone survival curves,
