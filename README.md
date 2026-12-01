@@ -82,3 +82,4 @@ cd tests && Rscript testthat.R
 ```
 
 28 tests: the simulator's censoring boundary, monotone survival curves,
+confidence bands bracketing the estimate, log-rank staying quiet when there is
