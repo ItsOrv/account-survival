@@ -86,3 +86,4 @@ confidence bands bracketing the estimate, log-rank staying quiet when there is
 no effect and firing when there is, and Cox recovering the direction of a
 planted hazard ratio.
 
+## Licence
