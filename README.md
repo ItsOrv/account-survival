@@ -88,3 +88,4 @@ planted hazard ratio.
 
 ## Licence
 
+MIT.
